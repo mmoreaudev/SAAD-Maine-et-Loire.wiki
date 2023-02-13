@@ -1,3 +1,7 @@
+# Welcome to the SAAD Maine-et-Loire wiki!
+
+This project was started in February 2022, during my internship in the department of Maine-et-Loire, but due to lack of time, it was not continued. I therefore decided to continue it on my own.
+
 ## Make the first request
 
 **The SAAD API is coded in PHP, but it can be used in several languages.**
