@@ -1,6 +1,7 @@
+## Make the first request
+
 **The SAAD API is coded in PHP, but it can be used in several languages.**
 
-## Make the first request
 For your first query we will display the communes.
 
 ```http
