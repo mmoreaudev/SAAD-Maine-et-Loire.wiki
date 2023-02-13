@@ -1,5 +1,3 @@
-## Municipalities 
-
 ### Create a municipality
 ```http
   POST https://api.maine-et-loire/saad/communes
