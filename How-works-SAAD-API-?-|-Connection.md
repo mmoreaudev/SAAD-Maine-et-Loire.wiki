@@ -1,5 +1,3 @@
-## User actions
-
 ### Connection
 
 ```http
